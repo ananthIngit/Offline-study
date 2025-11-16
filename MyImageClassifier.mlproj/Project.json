@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2025-11-15T18:47:32Z",
+        "event" : "projectCreated",
+        "id" : "B1307694-4C3B-4A62-8D06-2983CA5CB06B",
+        "subtitle" : "MyImageClassifier",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Gowri Mohan",
+  "createdDate" : "2025-11-15T18:47:32Z",
+  "description" : "",
+  "id" : "59DD141D-9808-4A7A-83B3-8D72AB591B10",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2025-11-15T18:47:32Z",
+  "projectName" : "MyImageClassifier",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "imageClassifier",
+  "title" : "Image Classification",
+  "version" : "1.1"
+}

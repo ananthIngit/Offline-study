@@ -1,0 +1,650 @@
+{
+  "activityEntities" : [
+    "trainingStarted",
+    [
+      {
+        "createdDate" : "2025-11-15T18:48:50Z",
+        "event" : "trainingStarted",
+        "id" : "666DE3AE-2009-4D3A-89A2-1D9D9AE7C420",
+        "subtitle" : "25 iterations",
+        "title" : "Training Started"
+      }
+    ],
+    "trainingDataAdded",
+    [
+      {
+        "createdDate" : "2025-11-15T18:47:47Z",
+        "event" : "trainingDataAdded",
+        "id" : "897F1176-16C7-45AC-9F73-ED33427A2BE1",
+        "subtitle" : "ClassifierData",
+        "title" : "Training Data Added"
+      }
+    ],
+    "trainingFinished",
+    [
+      {
+        "createdDate" : "2025-11-15T18:48:52Z",
+        "event" : "trainingFinished",
+        "id" : "6ED21CFA-07CB-4EC6-BB5C-CFEFC3DE7876",
+        "subtitle" : "Model converged at 9 iterations",
+        "title" : "Training Completed"
+      }
+    ],
+    "experimentCreated",
+    [
+      {
+        "createdDate" : "2025-11-15T18:47:33Z",
+        "event" : "experimentCreated",
+        "id" : "F8884C98-B95E-4657-91BD-A1208CF351F5",
+        "subtitle" : "MyImageClassifier 1",
+        "title" : "Model Source Created"
+      }
+    ]
+  ],
+  "contentDataResult" : {
+    "createdDate" : "2025-11-15T18:47:46Z"
+  },
+  "createdDate" : "2025-11-15T18:47:33Z",
+  "evaluationContainerEntity" : {
+    "createdDate" : "2025-11-15T18:48:53Z",
+    "evaluationEntities" : [
+      {
+        "analysedDataType" : "none",
+        "createdDate" : "2025-11-15T18:48:53Z",
+        "dataResult" : {
+
+        },
+        "id" : "e19937a9-2378-4253-85e8-9e6d623ca3bc"
+      }
+    ],
+    "id" : "7f3595f5-60e1-4f04-a854-7a2404e52031",
+    "modifiedDate" : "2025-11-15T18:48:53Z",
+    "previewType" : "imageClassifier",
+    "testingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2025-11-15T18:47:33Z",
+      "dataResult" : {
+        "createdDate" : "2025-11-15T18:47:46Z"
+      },
+      "id" : "a80c7e69-9642-462d-a8b0-d16d2276e233"
+    },
+    "trainingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2025-11-15T18:47:33Z",
+      "dataResult" : {
+        "classesCount" : 2,
+        "createdDate" : "2025-11-15T18:47:46Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "details" : [
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1841.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1840.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1834.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1847.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1839.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1828.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1837.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1838.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1836.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1835.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1845.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1829.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1832.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1843.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1842.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1833.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1831.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1830.jpg",
+              [
+                "Math"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1844.jpg",
+              [
+                "Text"
+              ],
+              "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1846.jpg",
+              [
+                "Text"
+              ]
+            ],
+            "labelStats" : {
+              "Math" : 10,
+              "Text" : 10
+            }
+          },
+          "issues" : [
+            {
+              "description" : "2 classes found, including Text, Math",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Less than 50 total images found - add more to improve model validation",
+              "severity" : "warning"
+            },
+            {
+              "description" : "Smallest class is \"Math\" with 10 images",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Text\" with 10 images",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 0,
+            "classCount" : 2,
+            "sampleCount" : 20
+          }
+        },
+        "dataSourceID" : "352386EB-0F7B-49A8-B47D-85E61D675C66",
+        "dataURL" : "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/",
+        "itemsCount" : 20
+      },
+      "dataSourceID" : "352386EB-0F7B-49A8-B47D-85E61D675C66",
+      "evaluationResult" : {
+        "imageClassifier" : {
+          "accuracy" : 1,
+          "confusionMatrix" : [
+            {
+              "actual" : "Math",
+              "count" : 10,
+              "expected" : "Math"
+            },
+            {
+              "actual" : "Text",
+              "count" : 10,
+              "expected" : "Text"
+            }
+          ],
+          "statsByLabel" : {
+            "Math" : {
+              "count" : 10,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Text" : {
+              "count" : 10,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "id" : "c99ee7d2-f81d-4dbe-a9f5-9ee1e2e99b97"
+    },
+    "validationEvaluationEntity" : {
+      "analysedDataType" : "auto",
+      "createdDate" : "2025-11-15T18:47:33Z",
+      "dataResult" : {
+        "createdDate" : "2025-11-15T18:47:46Z"
+      },
+      "evaluationResult" : {
+        "imageClassifier" : {
+          "accuracy" : 0,
+          "confusionMatrix" : [
+
+          ],
+          "statsByLabel" : {
+
+          }
+        }
+      },
+      "id" : "c5752418-fe3b-4143-b19b-26fe0353d145"
+    }
+  },
+  "evaluationEntity" : {
+    "analysedDataType" : "none",
+    "dataResult" : {
+
+    },
+    "id" : "607bb119-2928-4ff1-9b65-7d302a5f181b"
+  },
+  "evaluationState" : "uninitialized",
+  "id" : "F34D33C7-6F67-430E-9462-56CD078B1644",
+  "modelEntity" : {
+    "createdDate" : "2025-11-15T18:47:33Z",
+    "experimentID" : "F34D33C7-6F67-430E-9462-56CD078B1644",
+    "id" : "8EBC266E-9D00-429A-AF80-64751726665E",
+    "modelURL" : "Models/MyImageClassifier%201.mlmodel",
+    "modifiedDate" : "2025-11-15T18:47:33Z",
+    "title" : "",
+    "version" : "1.0"
+  },
+  "modifiedDate" : "2025-11-15T18:48:53Z",
+  "preferredFilename" : "MyImageClassifier 1",
+  "settingEntity" : {
+    "algorithmType" : "maxEnt",
+    "augmentations" : [
+
+    ],
+    "featureExtractorType" : "scenePrintV1",
+    "featureNames" : [
+
+    ],
+    "handActionClassifierAugmentations" : [
+
+    ],
+    "handPoseClassifierAugmentations" : [
+
+    ],
+    "harVideoAugmentations" : 0,
+    "iterationCount" : 25,
+    "seedType" : "default",
+    "styleTransferAlgorithmType" : "image",
+    "taskType" : "imageClassifier",
+    "transferLearningEmbeddingType" : "dynamic"
+  },
+  "snapshotRole" : {
+    "withoutSnapshots" : 0
+  },
+  "state" : "trained",
+  "title" : "MyImageClassifier 1",
+  "trainingEntity" : {
+    "analysedDataType" : "datasource",
+    "checkpointMetrics" : {
+      "25" : {
+        "createdDate" : "2025-11-15T18:48:52Z",
+        "iteration" : 25,
+        "metrics" : {
+
+        }
+      }
+    },
+    "dataResult" : {
+      "classesCount" : 2,
+      "createdDate" : "2025-11-15T18:47:46Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+          "details" : [
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1841.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1840.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1834.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1847.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1839.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1828.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1837.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1838.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1836.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1835.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1845.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1829.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1832.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1843.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1842.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1833.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1831.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Math/IMG_1830.jpg",
+            [
+              "Math"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1844.jpg",
+            [
+              "Text"
+            ],
+            "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/Text/IMG_1846.jpg",
+            [
+              "Text"
+            ]
+          ],
+          "labelStats" : {
+            "Math" : 10,
+            "Text" : 10
+          }
+        },
+        "issues" : [
+          {
+            "description" : "2 classes found, including Text, Math",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Less than 50 total images found - add more to improve model validation",
+            "severity" : "warning"
+          },
+          {
+            "description" : "Smallest class is \"Math\" with 10 images",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Largest class is \"Text\" with 10 images",
+            "severity" : "debug"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 0,
+          "classCount" : 2,
+          "sampleCount" : 20
+        }
+      },
+      "dataSourceID" : "352386EB-0F7B-49A8-B47D-85E61D675C66",
+      "dataURL" : "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/",
+      "itemsCount" : 20
+    },
+    "dataSourceID" : "352386EB-0F7B-49A8-B47D-85E61D675C66",
+    "featureExtractionCheckpointMayBeAvailable" : false,
+    "finishTime" : "2025-11-15T18:48:52Z",
+    "progress" : [
+      {
+        "count" : 0,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1
+      },
+      {
+        "count" : 2,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.01194298267364502,
+          "hasValidation" : false,
+          "iterationCount" : 2,
+          "trainingAccuracy" : 0.8,
+          "validationAccuracy" : 0
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.02087092399597168,
+          "hasValidation" : false,
+          "iterationCount" : 3,
+          "trainingAccuracy" : 0.9,
+          "validationAccuracy" : 0
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.025244951248168945,
+          "hasValidation" : false,
+          "iterationCount" : 4,
+          "trainingAccuracy" : 0.9,
+          "validationAccuracy" : 0
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.03369498252868652,
+          "hasValidation" : false,
+          "iterationCount" : 5,
+          "trainingAccuracy" : 1,
+          "validationAccuracy" : 0
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.05783796310424805,
+          "hasValidation" : false,
+          "iterationCount" : 9,
+          "trainingAccuracy" : 1,
+          "validationAccuracy" : 0
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 1
+      }
+    ],
+    "resumableCheckpoint" : {
+      "checkpointURL" : "file:///Users/gowrimohan/Library/Caches/com.apple.dt.createml/projects/59DD141D-9808-4A7A-83B3-8D72AB591B105c4b770581dfda9fae5557c99558fc416dac6879/sessions/checkpoint.sessions/F34D33C7-6F67-430E-9462-56CD078B1644/training-000000025.checkpoint",
+      "createdDate" : "2025-11-15T18:48:52Z",
+      "iteration" : 25
+    },
+    "resumableCheckpointURL" : "Checkpoints/F34D33C7-6F67-430E-9462-56CD078B1644.MyImageClassifier1.checkpoint",
+    "snapshottableCheckpointModelURL" : "Checkpoints/F34D33C7-6F67-430E-9462-56CD078B1644.MyImageClassifier1.checkpoint/training-000000025.checkpoint.model/checkpointModel.mlmodel",
+    "snapshottableCheckpoints" : {
+      "25" : {
+        "createdDate" : "2025-11-15T18:48:52Z",
+        "iteration" : 25,
+        "modelURL" : "file:///Users/gowrimohan/Library/Caches/com.apple.dt.createml/projects/59DD141D-9808-4A7A-83B3-8D72AB591B105c4b770581dfda9fae5557c99558fc416dac6879/sessions/checkpoint.sessions/F34D33C7-6F67-430E-9462-56CD078B1644/training-000000025.checkpoint.model/checkpointModel.mlmodel"
+      }
+    },
+    "startTime" : "2025-11-15T18:48:50Z",
+    "trainingAccuracy" : 1,
+    "trainingResults" : {
+      "imageClassifier" : {
+        "accuracy" : 1,
+        "confusionMatrix" : [
+          {
+            "actual" : "Math",
+            "count" : 10,
+            "expected" : "Math"
+          },
+          {
+            "actual" : "Text",
+            "count" : 10,
+            "expected" : "Text"
+          }
+        ],
+        "statsByLabel" : {
+          "Math" : {
+            "count" : 10,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Text" : {
+            "count" : 10,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "validationAccuracy" : 0,
+    "validationResults" : {
+      "imageClassifier" : {
+        "accuracy" : 0,
+        "confusionMatrix" : [
+
+        ],
+        "statsByLabel" : {
+
+        }
+      }
+    }
+  },
+  "validationEntity" : {
+    "analysedDataType" : "auto",
+    "dataResult" : {
+      "createdDate" : "2025-11-15T18:47:46Z"
+    },
+    "splitOptions" : {
+      "strategy" : {
+        "automatic" : {
+
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

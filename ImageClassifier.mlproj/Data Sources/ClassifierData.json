@@ -1,0 +1,51 @@
+{
+  "activityEntities" : [
+    "dataSourceTrainingStarted",
+    [
+      {
+        "createdDate" : "2025-11-15T19:51:59Z",
+        "event" : "dataSourceTrainingStarted",
+        "id" : "EB6814DE-904C-403C-8B0C-1D72F10E8628",
+        "subtitle" : "ImageClassifier 1",
+        "title" : "Used By"
+      }
+    ],
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2025-11-15T19:50:39Z",
+        "event" : "dataSourceCreated",
+        "id" : "4036C00B-9295-4539-A333-F567590C1047",
+        "subtitle" : "ClassifierData",
+        "title" : "Data Source Created"
+      }
+    ],
+    "dataSourceMetrics",
+    [
+      {
+        "createdDate" : "2025-11-15T19:51:59Z",
+        "event" : "dataSourceMetrics",
+        "id" : "B8AAACB6-5604-4797-A044-ABC4247A403A",
+        "subtitle" : "2 Classes, 20 Items",
+        "title" : "Data Summary"
+      }
+    ]
+  ],
+  "createdDate" : "2025-11-15T19:50:39Z",
+  "dataPathRelativeToProjectURL" : "../ClassifierData/",
+  "dataResult" : {
+    "createdDate" : "2025-11-15T19:50:39Z",
+    "dataSourceID" : "AA8D5051-6377-4FE3-A4DE-2F17FB05D8A7",
+    "dataURL" : "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/"
+  },
+  "dataURL" : "file:///Users/gowrimohan/Desktop/gowri/offlinestudy/ClassifierData/",
+  "experimentIDs" : [
+    "B6613BA8-5205-48A2-83E7-4A3CEFCBBA9B"
+  ],
+  "id" : "AA8D5051-6377-4FE3-A4DE-2F17FB05D8A7",
+  "modifiedDate" : "2025-11-15T19:51:59Z",
+  "pathType" : 0,
+  "preferredFilename" : "ClassifierData",
+  "title" : "ClassifierData",
+  "version" : "1.0"
+}
